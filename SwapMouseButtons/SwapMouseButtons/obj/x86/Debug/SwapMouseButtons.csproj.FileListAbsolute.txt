@@ -1,0 +1,4 @@
+c:\users\dmyerscough\documents\visual studio 2010\Projects\SwapMouseButtons\SwapMouseButtons\bin\Debug\SwapMouseButtons.exe
+c:\users\dmyerscough\documents\visual studio 2010\Projects\SwapMouseButtons\SwapMouseButtons\bin\Debug\SwapMouseButtons.pdb
+c:\users\dmyerscough\documents\visual studio 2010\Projects\SwapMouseButtons\SwapMouseButtons\obj\x86\Debug\SwapMouseButtons.exe
+c:\users\dmyerscough\documents\visual studio 2010\Projects\SwapMouseButtons\SwapMouseButtons\obj\x86\Debug\SwapMouseButtons.pdb
